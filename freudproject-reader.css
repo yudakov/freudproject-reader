@@ -169,6 +169,18 @@ nav {
 
 .entry blockquote {
 	border: none;
+	padding: 0 2em 1em 3.75em;
+}
+
+.entry blockquote p {
+	font-size: 1.3rem !important;
+	text-indent: 0;
+	text-align: left !important;
+	line-height: 110%;
+}
+
+.entry blockquote:before {
+	content: none;
 }
 
 .entry-inner > table * {
@@ -182,5 +194,25 @@ nav {
 }
 
 .sidebar {
+	display: none;
+}
+
+#footer-logo {
+	display: inline-block !important;
+}
+
+.grid {
+	float: none;
+}
+
+footer {
+	text-align: center;
+}
+
+#footer .widget {
+	padding-bottom: 0;
+}
+
+#footer-bottom #back-to-top {
 	display: none;
 }
