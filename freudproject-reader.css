@@ -9,14 +9,29 @@ body {
 	background-color: #2B2F35 !important;
 }
 
+html {
+	scrollbar-color: #424851 #2b2f35;
+}
+
 main {
 	background-color: #fff !important;
 	box-shadow: 0 0 2em #131416;
+	width: 52em !important;
+  margin: 0 auto;
+	float: none !important;
+}
+
+main.content .entry-inner p, .page main.content .entry p {
+	font-family: inherit !important;
 }
 
 main > .page-title {
 	background-color1: #2B2F35 !important;
 	display: none;
+}
+
+ul.nav {
+	text-align: center;
 }
 
 .span-reading-time {
@@ -32,6 +47,12 @@ main > .page-title {
 	opacity: 35%;	
 }
 
+.toggle-search {
+	color: inherit;
+	-webkit-box-shadow: none;
+	shadow: none;
+}
+
 .hu-pad, .post-inner > .image-container {
 	padding: 0
 }
@@ -42,6 +63,19 @@ article {
 
 article.post {
 	padding: 0;
+	font-family: Times New Roman, serif;
+}
+
+article.post p {
+	font-size: 1.4rem !important;
+	line-height: 120%;
+	text-aling: justify;
+	text-indent: 2.5em;
+	hyphens: auto; 
+}
+
+article.post h1 {
+	text-align: center;
 }
 
 .post-inner > div {
@@ -72,7 +106,12 @@ article.post {
 }
 
 .post-title {
+	color: #333;
 	margin-bottom: 0;
+}
+
+.single .post-inner .post-title {
+	font-family: inherit !important;
 }
 
 #nav-topbar .nav li a {
@@ -87,6 +126,10 @@ article.post {
 header {
 	padding-top: 0 !important;
 	margin-bottom: 25px;
+}
+
+.main-inner {
+	padding: 0 !important;
 }
 
 nav {
