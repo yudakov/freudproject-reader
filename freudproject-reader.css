@@ -111,7 +111,8 @@ nav {
 #comments,
 .flex-control-nav,
 .flex-direction-nav,
-#nav-footer {
+#nav-footer,
+.post-tags {
 	display: none;
 }
 .post-list, .post-list .post-row {
