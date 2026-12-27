@@ -13,7 +13,10 @@
 	--fg-dark2: #151818;
 }
 
-*, #header, #page .container-inner, div.main {
+*,
+#header,
+#page .container-inner,
+div.main {
 	background-color: inherit !important;
 }
 
@@ -29,17 +32,18 @@ main {
 	background-color: #fff !important;
 	box-shadow: 0 0 2em var(--bg-0);
 	width: 52em !important;
-  margin: 0 auto;
+	margin: 0 auto;
 	float: none !important;
 	color: var(--fg-dark) !important;
 }
 
-main.content .entry-inner p, .page main.content .entry p {
+main.content .entry-inner p,
+.page main.content .entry p {
 	font-family: inherit !important;
 }
 
 main > .page-title {
-	background-color1: #2B2F35 !important;
+	background-color1: #2b2f35 !important;
 	display: none;
 }
 
@@ -57,7 +61,7 @@ ul.nav {
 
 .alx-tabs-container img,
 #header-widgets {
-	opacity: 35%;	
+	opacity: 35%;
 }
 
 .toggle-search {
@@ -66,37 +70,38 @@ ul.nav {
 	shadow: none;
 }
 
-.hu-pad, .post-inner > .image-container {
-	padding: 0
+.hu-pad,
+.post-inner > .image-container {
+	padding: 0;
 }
 
 article {
 	padding: 0 2em;
-}
+	&.post {
+		padding: 0;
+		font-family:
+			Times New Roman,
+			serif;
 
-article.post {
-	padding: 0;
-	font-family: Times New Roman, serif;
-}
+		p {
+			font-size: 1.25rem !important;
+			line-height: 120%;
+			text-aling: justify;
+			text-indent: 2.5em;
+			hyphens: auto;
+		}
 
-article.post p {
-	font-size: 1.25rem !important;
-	line-height: 120%;
-	text-aling: justify;
-	text-indent: 2.5em;
-	hyphens: auto; 
-}
-
-article.post h1 {
-	text-align: center;
+		h1 {
+			text-align: center;
+		}
+	}
 }
 
 .post-inner > div {
 	padding: 0 3.5rem;
-}
-
-.post-inner > div.post-thumbnail {
-	padding: 0;
+	&.post-thumbnail {
+		padding: 0;
+	}
 }
 
 .post-inner > h2 {
@@ -171,7 +176,8 @@ nav {
 .post-tags {
 	display: none;
 }
-.post-list, .post-list .post-row {
+.post-list,
+.post-list .post-row {
 	margin: 0;
 	padding: 0;
 }
@@ -183,17 +189,15 @@ nav {
 .entry blockquote {
 	border: none;
 	padding: 0 2em 1em 3.5em;
-}
-
-.entry blockquote p {
-	font-size: 1.2rem !important;
-	text-indent: 0;
-	text-align: left !important;
-	line-height: 110%;
-}
-
-.entry blockquote:before {
-	content: none;
+	p {
+		font-size: 1.2rem !important;
+		text-indent: 0;
+		text-align: left !important;
+		line-height: 110%;
+	}
+	&:before {
+		content: none;
+	}
 }
 
 .entry-inner > table * {
@@ -252,7 +256,8 @@ footer {
 		box-shadow: 0 0 2em #000;
 		color: var(--fg-dark2) !important;
 	}
-	header, footer {
+	header,
+	footer {
 		background-color: var(--bg-0) !important;
 		border-color: var(--bg-root) !important;
 		filter: blur(0.6px);
