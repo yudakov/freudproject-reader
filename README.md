@@ -6,7 +6,8 @@
 3. Открываем в браузере [freudproject.ru](https://freudproject.ru/).
 4. Справа от адресной строки находим иконку "User JavaScript and CSS", выбираем "Новое правило для сайта".
 5. Откроется окно, там:
-   - в поле "SCSS" вставляем текст отсюда: [freudproject-reader.css](freudproject-reader.css)
+   - в поле "SCSS" вставляем текст отсюда: [freudproject.css](freudproject.css)
+   - в поле "JavaScript" вставляем текст отсюда: [freudproject.js](freudproject.js)
 6. Жмём сохранить. Готово.
 
 ## Как выключить / включить:
