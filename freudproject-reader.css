@@ -1,24 +1,37 @@
 /* 
 Режим чтения для сайта: https://freudproject.ru/
 */
+:root {
+	--bg-0: #131416;
+	--bg-root: #2b2f35;
+	--bg-2: #34393f;
+	--bg-3: #424851;
+	--fg-main: #cccfcf;
+	--fg-footer: #aaafaf;
+	--fg-widget: #888e8e;
+	--fg-dark: #222626;
+	--fg-dark2: #151818;
+}
+
 *, #header, #page .container-inner, div.main {
 	background-color: inherit !important;
 }
 
 body {
-	background-color: #2B2F35 !important;
+	background-color: var(--bg-root) !important;
 }
 
 html {
-	scrollbar-color: #424851 #2b2f35;
+	scrollbar-color: var(--bg-3) var(--bg-root);
 }
 
 main {
 	background-color: #fff !important;
-	box-shadow: 0 0 2em #131416;
+	box-shadow: 0 0 2em var(--bg-0);
 	width: 52em !important;
   margin: 0 auto;
 	float: none !important;
+	color: var(--fg-dark) !important;
 }
 
 main.content .entry-inner p, .page main.content .entry p {
@@ -67,7 +80,7 @@ article.post {
 }
 
 article.post p {
-	font-size: 1.4rem !important;
+	font-size: 1.25rem !important;
 	line-height: 120%;
 	text-aling: justify;
 	text-indent: 2.5em;
@@ -169,11 +182,11 @@ nav {
 
 .entry blockquote {
 	border: none;
-	padding: 0 2em 1em 3.75em;
+	padding: 0 2em 1em 3.5em;
 }
 
 .entry blockquote p {
-	font-size: 1.3rem !important;
+	font-size: 1.2rem !important;
 	text-indent: 0;
 	text-align: left !important;
 	line-height: 110%;
@@ -215,4 +228,37 @@ footer {
 
 #footer-bottom #back-to-top {
 	display: none;
+}
+
+.toggle-search {
+	right: 50px;
+}
+
+.toggle-fs {
+	position: absolute;
+	top: -50px;
+	right: 0;
+	padding: 13px 20px;
+	border: none;
+	color: var(--fg-widget);
+	cursor: pointer;
+}
+
+@media (display-mode: fullscreen) {
+	body {
+		background-color: var(--bg-0) !important;
+	}
+	main {
+		box-shadow: 0 0 2em #000;
+		color: var(--fg-dark2) !important;
+	}
+	header, footer {
+		background-color: var(--bg-0) !important;
+		border-color: var(--bg-root) !important;
+		filter: blur(0.6px);
+		opacity: 50%;
+	}
+	html {
+		scrollbar-color: var(--bg-root) var(--bg-0);
+	}
 }
